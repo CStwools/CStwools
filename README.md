@@ -6,51 +6,65 @@
 </p>
 
 <p align="center">
-  A free Windows app for CS2 that puts 6 tools in one window:<br>
-  match stats, soundboard, grenade lineups, skin inventory, pro matches and RGB lighting.
+  <b>Understand your CS2 matches and get better.</b><br>
+  A free Windows app that analyses your demos for you.<br>
+  In the same window: a soundboard, grenade lineups, your skin inventory, pro matches and RGB lighting.
 </p>
 
 <p align="center">
   <a href="https://github.com/CStwools/CStwools/releases/latest/download/CStwools.zip"><b>Download CStwools</b></a> ·
+  <a href="#install">How to install</a> ·
   <a href="https://github.com/CStwools/CStwools/releases">All versions</a> ·
   <a href="https://discord.gg/ua7U6u9ZU4">Discord</a> ·
   <a href="https://ko-fi.com/cstwools">Ko-fi</a> ·
   <a href="README.fr.md">Français</a>
 </p>
 
-![The CStwools window with its six tools](images/app.webp)
+![The Stats overview: last session, rating, rank and form](images/stats-overview.webp)
 
-You turn on the tools you want and hide the rest. The app is in English and French.
+## Stats: your matches, analysed for you
 
-## Install
-
-1. Download [`CStwools.zip`](https://github.com/CStwools/CStwools/releases/latest/download/CStwools.zip) (186 MB) and unzip it wherever you like. There is no installer.
-2. Run `CStwools.exe`. The first time, Windows shows "Windows protected your PC" because the app isn't signed: click **More info**, then **Run anyway**.
-3. Choose your language, your tools and their features. Connecting your Steam account is optional.
-
-When a new version is out, CStwools offers to install it.
-
-> [!NOTE]
-> The files called "Source code" on the releases page only contain this page and its pictures. GitHub adds them by itself. The app is in `CStwools.zip`.
-
-## The six tools
-
-### Stats
-
-- Pulls your match history from Steam, then downloads and analyses the demos of your matches
-- Report after every match and session: aim, duels, trades, utility, economy
-- 2D replay of every round, and heatmaps
-- Advice based on how you compare to the players in your own lobbies, with 3 priorities to work on
-- "Who carries?": you and your friends, over the matches you played together
-- Automatic clips of your best rounds, recorded with OBS
-- Demo analyser for matches you didn't play in, pro matches included
-- Your heart rate on screen while you play, with a compatible Bluetooth watch or chest strap
+Connect your Steam account by scanning a QR code. CStwools pulls your match history, then downloads and analyses the demos of your matches, even with CS2 closed.
 
 Faceit doesn't let apps download its demos: you click "Download demo" on their site, and CStwools does the rest.
 
+### After every match
+
+- Report on the match and on the whole session: aim, duels, trades, utility, economy
+- 2D replay of every round, with the shots and the grenades, plus heatmaps
+- HLTV Rating 3.0, estimated from the demo (current map pool only, Rating 2.0 on the other maps)
+- Automatic clips of your best rounds, recorded with OBS
+
 ![Report of a match in Stats](images/stats-report.webp)
 
-![Heatmap of a match in Stats](images/stats-heatmap.webp)
+![2D replay of a round in Stats](images/stats-replay.webp)
+
+### To get better
+
+- A coach compares you to the players in your own lobbies, skill by skill and map by map
+- 3 priorities to work on, each with a drill and a target in numbers
+- The situations to review, opened in the replay just before they happen
+
+![The coach in Stats: overall score, strengths and weaknesses](images/stats-coach.webp)
+
+### Your profile
+
+- Player card: your role on each side (entry, lurker, anchor, rotator...), your weapon and your style
+- Your rank in Premier, Faceit and Competitive, your progress over time and your records
+- Your heart rate on screen while you play, with a compatible Bluetooth watch or chest strap
+
+### With your friends, and the pros
+
+- "Who carries?": you and your friends, over the matches you played together
+- Demo analyser for matches you didn't play in: drop in the demo of a pro or a friend, your own stats don't change
+
+!["Who carries?" in Stats](images/stats-friends.webp)
+
+## Five more tools in the same window
+
+You turn on the ones you want and hide the rest. The app is in English and French.
+
+![The CStwools window with its six tools](images/app.webp)
 
 ### CSBoard
 
@@ -97,6 +111,17 @@ Faceit doesn't let apps download its demos: you click "Download demo" on their s
 Only tested with Corsair (iCUE) and OpenRGB. Other brands may not work.
 
 ![Live preview of the keyboard in RGB](images/rgb.webp)
+
+## Install
+
+1. Download [`CStwools.zip`](https://github.com/CStwools/CStwools/releases/latest/download/CStwools.zip) (186 MB) and unzip it wherever you like. There is no installer.
+2. Run `CStwools.exe`. The first time, Windows shows "Windows protected your PC" because the app isn't signed: click **More info**, then **Run anyway**.
+3. Choose your language, your tools and their features. Connecting your Steam account is optional.
+
+When a new version is out, CStwools offers to install it.
+
+> [!NOTE]
+> The files called "Source code" on the releases page only contain this page and its pictures. GitHub adds them by itself. The app is in `CStwools.zip`.
 
 ## What you need
 
