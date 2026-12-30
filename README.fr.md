@@ -13,7 +13,6 @@
 <p align="center">
   <a href="https://github.com/CStwools/CStwools/releases/latest/download/CStwools.zip"><b>Télécharger CStwools</b></a> ·
   <a href="https://github.com/CStwools/CStwools/releases">Toutes les versions</a> ·
-  <a href="https://cstwools.com/fr/">Site</a> ·
   <a href="https://discord.gg/ua7U6u9ZU4">Discord</a> ·
   <a href="https://ko-fi.com/cstwools">Ko-fi</a> ·
   <a href="README.md">English</a>
@@ -152,6 +151,6 @@ Oui, tout. Les dons ne débloquent rien.
 
 CStwools © 2026 [Donald Trunks](https://steamcommunity.com/profiles/76561197986097719). Gratuit, revente interdite : voir [LICENSE.txt](LICENSE.txt).
 
-Cette page et [cstwools.com](https://cstwools.com/fr/) sont les seuls endroits officiels pour télécharger CStwools. Partage le lien, pas les fichiers : une copie trouvée ailleurs a pu être modifiée. Tu peux montrer l'appli en vidéo, en stream et dans des articles, même sur une chaîne qui rapporte de l'argent.
+Cette page est le seul endroit officiel pour télécharger CStwools. Partage le lien, pas les fichiers : une copie trouvée ailleurs a pu être modifiée. Tu peux montrer l'appli en vidéo, en stream et dans des articles, même sur une chaîne qui rapporte de l'argent.
 
 CStwools n'est ni fait ni approuvé par Valve. Counter-Strike et Steam sont des marques de Valve Corporation.
