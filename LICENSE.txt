@@ -1,0 +1,96 @@
+CStwools - Non-commercial licence
+Copyright (c) 2026 Donald Trunks. All rights reserved, except what this licence allows.
+
+(Version francaise plus bas. En cas de difference, la version francaise fait foi.)
+
+1. What you may do
+   - Download CStwools for free from its official page (the one named in the
+     README, or a page the author names later), install it and use it for your
+     own use.
+   - Change it for your own use, on your own computer.
+   - Share the link to the official page anywhere (Discord, forums, social
+     networks, websites...).
+   - Show CStwools in videos, streams, screenshots and articles, even on a
+     channel or site that earns money, as long as you don't charge for CStwools
+     itself.
+
+2. What you may not do without the author's written permission
+   - Sell CStwools, rent it, or ask for money, a subscription, a donation or any
+     other payment in exchange for it, alone or inside another product or service.
+   - Share or host the files of CStwools anywhere other than the official page,
+     even unchanged and for free (share the link instead).
+   - Share a changed version, a part of its code, or a program built from it.
+   - Remove or change the author's name, this licence or the copyright notices.
+   - Publish CStwools, or a program based on it, under another name or as your own.
+   Donations made to the author through the links shown in CStwools are not affected.
+
+3. Other people's components
+   CStwools ships libraries and tools made by others (Python and the libraries in
+   the runtime folder, and the tools it downloads such as OBS, FFmpeg or
+   VB-Cable). They keep their own licences: this licence only covers the work of
+   the author of CStwools.
+
+4. No warranty
+   CStwools is given as it is, without any warranty. The author is not
+   responsible for any damage that comes from using it, as far as the law allows.
+   CStwools is not made by, linked to or endorsed by Valve.
+
+5. End of the licence
+   Breaking this licence ends your right to use CStwools.
+
+6. Later versions
+   The author may change these terms for later versions, or make them paid.
+   A version you already received stays under the licence that came with it.
+
+7. Law
+   This licence is governed by French law.
+
+---------------------------------------------------------------------------------
+
+CStwools - Licence non commerciale
+Copyright (c) 2026 Donald Trunks. Tous droits reserves, sauf ce que cette licence permet.
+
+1. Ce que tu peux faire
+   - Telecharger CStwools gratuitement sur sa page officielle (celle indiquee dans
+     le README, ou une page que l'auteur indiquera plus tard), l'installer et
+     l'utiliser pour ton propre usage.
+   - Le modifier pour ton propre usage, sur ton ordinateur.
+   - Partager le lien de la page officielle partout (Discord, forums, reseaux
+     sociaux, sites...).
+   - Montrer CStwools en video, en stream, en captures d'ecran et dans des
+     articles, meme sur une chaine ou un site qui rapporte de l'argent, tant que
+     tu ne fais pas payer CStwools lui-meme.
+
+2. Ce que tu ne peux pas faire sans l'accord ecrit de l'auteur
+   - Vendre ou louer CStwools, ou demander de l'argent, un abonnement, un don ou
+     tout autre paiement en echange, seul ou dans un autre produit ou service.
+   - Partager ou heberger les fichiers de CStwools ailleurs que sur la page
+     officielle, meme non modifies et gratuitement (partage le lien a la place).
+   - Diffuser une version modifiee, une partie de son code, ou un programme fait
+     a partir de lui.
+   - Retirer ou changer le nom de l'auteur, cette licence ou les mentions de
+     copyright.
+   - Publier CStwools, ou un programme fait a partir de lui, sous un autre nom ou
+     comme etant le tien.
+   Les dons faits a l'auteur par les liens affiches dans CStwools ne sont pas concernes.
+
+3. Composants d'autres auteurs
+   CStwools contient des bibliotheques et outils faits par d'autres (Python et les
+   bibliotheques du dossier runtime, et les outils qu'il telecharge comme OBS,
+   FFmpeg ou VB-Cable). Ils gardent leurs propres licences : cette licence ne
+   couvre que le travail de l'auteur de CStwools.
+
+4. Aucune garantie
+   CStwools est fourni tel quel, sans aucune garantie. L'auteur n'est pas
+   responsable des dommages qui viendraient de son utilisation, dans la limite
+   de ce que la loi permet. CStwools n'est ni fait, ni lie, ni approuve par Valve.
+
+5. Fin de la licence
+   Ne pas respecter cette licence met fin a ton droit d'utiliser CStwools.
+
+6. Versions suivantes
+   L'auteur peut changer ces conditions pour les versions suivantes, ou les
+   rendre payantes. Une version deja recue reste sous la licence fournie avec elle.
+
+7. Loi applicable
+   Cette licence est soumise au droit francais.
