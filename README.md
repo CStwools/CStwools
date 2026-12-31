@@ -15,6 +15,7 @@
   <a href="https://github.com/CStwools/CStwools/releases/latest/download/CStwools.zip"><b>Download CStwools</b></a> ·
   <a href="#install">How to install</a> ·
   <a href="https://github.com/CStwools/CStwools/releases">All versions</a> ·
+  <a href="https://cstwools.com">Website</a> ·
   <a href="https://discord.gg/ua7U6u9ZU4">Discord</a> ·
   <a href="https://ko-fi.com/cstwools">Ko-fi</a> ·
   <a href="README.fr.md">Français</a>
@@ -176,6 +177,6 @@ Yes, all of it. Donations don't unlock anything.
 
 CStwools © 2026 [Donald Trunks](https://steamcommunity.com/profiles/76561197986097719). Free to use, not to sell: see [LICENSE.txt](LICENSE.txt).
 
-This page is the only official place to download CStwools. Share the link, not the files: a copy found elsewhere may have been tampered with. You can show the app in videos, streams and articles, even on a channel that earns money.
+This page and [cstwools.com](https://cstwools.com) are the only official places to download CStwools. Share the link, not the files: a copy found elsewhere may have been tampered with. You can show the app in videos, streams and articles, even on a channel that earns money.
 
 CStwools is not made or endorsed by Valve. Counter-Strike and Steam are trademarks of Valve Corporation.
