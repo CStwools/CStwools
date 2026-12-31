@@ -163,7 +163,7 @@ Un jeton de connexion sur ton PC, que tu peux retirer dans les Réglages. Tu te 
 CStwools n'est pas validée par Valve. Les règles de Steam limitent les outils automatiques, sans dire clairement si lire son propre historique en fait partie. CStwools le fait lentement, et ne touche ni à tes échanges ni à tes achats. Si tu préfères éviter, une partie de l'appli marche sans compte.
 
 **Est-ce open source ?**
-Non. L'appli est gratuite, sous une [licence non commerciale](LICENSE.txt). Le code des 6 outils est dans le zip en fichiers Python et JavaScript lisibles, dans le dossier `programs` : tu peux regarder ce qu'ils font.
+Non. L'appli est gratuite, sous une [licence non commerciale](LICENSE.txt).
 
 **C'est vraiment gratuit ?**
 Oui, tout. Les dons ne débloquent rien.

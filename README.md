@@ -163,7 +163,7 @@ A sign-in token on your PC, which you can remove in Settings. You sign in by sca
 CStwools isn't approved by Valve. Steam's rules limit automatic tools, without saying clearly whether reading your own history is one of them. CStwools does it slowly, and touches neither your trades nor your purchases. If you'd rather not, part of the app works without an account.
 
 **Is it open source?**
-No. It's free under a [non-commercial licence](LICENSE.txt). The code of the 6 tools is in the zip as plain Python and JavaScript files, in the `programs` folder, so you can read what they do.
+No. It's free under a [non-commercial licence](LICENSE.txt).
 
 **Is it really free?**
 Yes, all of it. Donations don't unlock anything.
